@@ -1,1 +1,1 @@
-Welcome to the LaserCut wiki!  Please post questions and feedback here.
+Welcome to the LaserCut wiki!  I'll post additional information about LaserCut here, as time permits.
